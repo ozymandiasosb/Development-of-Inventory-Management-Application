@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Inventory | IMS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="app-page">
+    <nav class="side-nav"><a class="side-brand" href="dashboard.html"><span class="brand-cube">⬡</span> Inventory</a><div class="side-links"><a href="dashboard.html" data-page="dashboard.html">▦ <span>Dashboard</span></a><a href="manage-inventory.html" data-page="manage-inventory.html">⬡ <span>Products</span></a><a href="categories.html" data-page="categories.html">◇ <span>Categories</span></a><a href="suppliers.html" data-page="suppliers.html">▣ <span>Suppliers</span></a><a href="locations.html" data-page="locations.html">⌖ <span>Locations</span></a><a href="search-inventory.html" data-page="search-inventory.html">⌕ <span>Search inventory</span></a><a href="billing.html" data-page="billing.html">₹ <span>Billing / POS</span></a><a href="cycle-counts.html" data-page="cycle-counts.html">✓ <span>Cycle counts</span></a><a href="alerts.html" data-page="alerts.html">⚠ <span>Alerts</span></a><a href="analytics.html" data-page="analytics.html">▥ <span>Reports</span></a><a href="settings.html" data-page="settings.html">⚙ <span>Settings</span></a></div><div class="side-user"><span class="user-avatar" id="sideAvatar">A</span><span><b id="sideUserName">Admin</b><small>Administrator</small></span></div></nav>
+<header class="app-topbar">
+        <a class="topbar-back" href="dashboard.html" aria-label="Back to dashboard">←</a>
+        <span class="topbar-title">Search</span>
+        <span class="status-pill">IMS</span>
+    </header>
+
+    <main class="content-main">
+        <section class="page-heading">
+            <p class="eyebrow">WAREHOUSE</p>
+            <h1>Find an item</h1>
+            <p class="subtitle">Search your inventory by product name.</p>
+        </section>
+
+        <section class="content-card">
+            <form id="searchForm" class="search-form">
+                <label for="productSearch">Product name</label>
+                <div class="search-row">
+                    <input id="productSearch" type="search" placeholder="Search products..." autocomplete="off">
+                    <button class="primary-button" type="submit">Search</button>
+                </div>
+                <label for="categoryFilter">Category (optional)</label>
+                <input id="categoryFilter" type="search" placeholder="Filter by category..." autocomplete="off">
+            </form>
+        </section>
+
+        <section class="content-card">
+            <div class="section-heading">
+                <h2>Search results</h2>
+                <span id="resultCount">0 found</span>
+            </div>
+            <p class="empty-state" id="searchEmpty">No products yet. Add products to your inventory first.</p>
+            <div class="table-wrap" id="searchTableWrap" hidden>
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Product</th>
+                            <th>Category</th>
+                            <th>Quantity</th>
+                            <th>Aisle / Bin</th>
+                            <th>Price</th>
+                            <th>Stock</th>
+                        </tr>
+                    </thead>
+                    <tbody id="searchResultsBody"></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Main navigation">
+        <a class="nav-item" href="dashboard.html"><span aria-hidden="true">▦</span>Dashboard</a>
+        <a class="nav-item active" href="search-inventory.html"><span aria-hidden="true">⌗</span>Search</a>
+        <a class="nav-item" href="index.html"><span aria-hidden="true">⚙</span>Account</a>
+        <a class="nav-item" href="manage-inventory.html"><span aria-hidden="true">◯</span>Inventory</a>
+    </nav>
+    <script src="script.js"></script>
+</body>
+</html>
